@@ -1,4 +1,9 @@
-# Ciranda
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ciranda-dev/.github/main/profile/ciranda-horizontal-white.svg">
+    <img alt="Ciranda" src="https://raw.githubusercontent.com/ciranda-dev/.github/main/profile/ciranda-horizontal-black.svg" height="48">
+  </picture>
+</p>
 
 We are Ciranda, a small team building open-source software that connects people directly, peer to peer. Kolo is our main project, along with free apps like chat, board, meet and share. Everything we make is open source.
 
