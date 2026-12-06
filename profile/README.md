@@ -13,24 +13,24 @@ Ciranda builds peer-to-peer software in the open. People connect directly, their
 
 | | |
 |---|---|
-| **[Kolo](https://kolo.ciranda.dev)** | A peer-to-peer stack in Go: identity, encrypted connections, peer discovery, signed data, files and live audio and video. Small libraries, open source, one job each. |
+| **[Kolo](https://kolo.ciranda.dev)** | A peer-to-peer stack in Go: identity, encrypted connections, peer discovery, signed data, encrypted groups, files and live audio and video. Small libraries, open source, one job each. |
 | **[Capy](https://capy.ciranda.dev)** | Peer-to-peer meeting rooms for desktop and mobile. Calls, shared notes and a whiteboard, with transcripts and minutes made on your own computer. [Download](https://capy.ciranda.dev/downloads) · [Releases](https://github.com/ciranda-dev/capy-releases) |
-| **Kolo examples** | Four desktop apps built only with the Kolo libraries: [Chat](https://github.com/ciranda-dev/kolo-chat-wails3-example), [Board](https://github.com/ciranda-dev/kolo-board-wails3-example), [Meet](https://github.com/ciranda-dev/kolo-meet-wails3-example) and [Share](https://github.com/ciranda-dev/kolo-share-wails3-example). |
+| **Kolo examples** | Five desktop apps built only with the Kolo libraries: [Chat](https://github.com/ciranda-dev/kolo-chat-wails3-example), [Board](https://github.com/ciranda-dev/kolo-board-wails3-example), [Meet](https://github.com/ciranda-dev/kolo-meet-wails3-example), [Share](https://github.com/ciranda-dev/kolo-share-wails3-example) and [Group](https://github.com/ciranda-dev/kolo-group-wails3-example). |
 
 ## The Kolo stack
 
 Each library depends only on the layers above it. Take one, or stack several. The full list is in [awesome-kolo](https://github.com/ciranda-dev/awesome-kolo).
 
-| Identity | Connections | Discovery | Data | Files | Audio and video |
-|---|---|---|---|---|---|
-| [kolo-id](https://github.com/ciranda-dev/kolo-id) | [kolo-transport](https://github.com/ciranda-dev/kolo-transport) | [kolo-dht](https://github.com/ciranda-dev/kolo-dht) | [kolo-log](https://github.com/ciranda-dev/kolo-log) | [kolo-blobs](https://github.com/ciranda-dev/kolo-blobs) | [kolo-moq](https://github.com/ciranda-dev/kolo-moq) |
-| [kolo-codec](https://github.com/ciranda-dev/kolo-codec) | [kolo-secure](https://github.com/ciranda-dev/kolo-secure) | [kolo-swarm](https://github.com/ciranda-dev/kolo-swarm) | [kolo-store](https://github.com/ciranda-dev/kolo-store) | [kolo-files](https://github.com/ciranda-dev/kolo-files) | [kolo-media](https://github.com/ciranda-dev/kolo-media) |
-| | | [kolo-relay](https://github.com/ciranda-dev/kolo-relay) | [kolo-kv](https://github.com/ciranda-dev/kolo-kv) | | [kolo-audio](https://github.com/ciranda-dev/kolo-audio) |
-| | | [kolo-node](https://github.com/ciranda-dev/kolo-node) | [kolo-sync](https://github.com/ciranda-dev/kolo-sync) | | [kolo-video](https://github.com/ciranda-dev/kolo-video) |
-| | | [kolo-invite](https://github.com/ciranda-dev/kolo-invite) | [kolo-pin](https://github.com/ciranda-dev/kolo-pin) | | |
-| | | | [kolo-braid](https://github.com/ciranda-dev/kolo-braid) | | |
+| Identity | Connections | Discovery | Data | Groups | Files | Audio and video | Bridges |
+|---|---|---|---|---|---|---|---|
+| [kolo-id](https://github.com/ciranda-dev/kolo-id) | [kolo-transport](https://github.com/ciranda-dev/kolo-transport) | [kolo-dht](https://github.com/ciranda-dev/kolo-dht) | [kolo-log](https://github.com/ciranda-dev/kolo-log) | [kolo-gossip](https://github.com/ciranda-dev/kolo-gossip) | [kolo-blobs](https://github.com/ciranda-dev/kolo-blobs) | [kolo-moq](https://github.com/ciranda-dev/kolo-moq) | kolo-ipc (soon) |
+| [kolo-codec](https://github.com/ciranda-dev/kolo-codec) | [kolo-secure](https://github.com/ciranda-dev/kolo-secure) | [kolo-swarm](https://github.com/ciranda-dev/kolo-swarm) | [kolo-store](https://github.com/ciranda-dev/kolo-store) | [kolo-mls](https://github.com/ciranda-dev/kolo-mls) | [kolo-files](https://github.com/ciranda-dev/kolo-files) | [kolo-media](https://github.com/ciranda-dev/kolo-media) | kolo-rpc (soon) |
+| | | [kolo-relay](https://github.com/ciranda-dev/kolo-relay) | [kolo-kv](https://github.com/ciranda-dev/kolo-kv) | | | [kolo-audio](https://github.com/ciranda-dev/kolo-audio) | kolo-http (soon) |
+| | | [kolo-node](https://github.com/ciranda-dev/kolo-node) | [kolo-sync](https://github.com/ciranda-dev/kolo-sync) | | | [kolo-video](https://github.com/ciranda-dev/kolo-video) | kolo-ffi (soon) |
+| | | [kolo-invite](https://github.com/ciranda-dev/kolo-invite) | [kolo-pin](https://github.com/ciranda-dev/kolo-pin) | | | | JavaScript package (soon) |
+| | | | [kolo-braid](https://github.com/ciranda-dev/kolo-braid) | | | | |
 
-Kolo is in beta: every library is 0.1.0 and the API can change before 1.0.0. Start with the [guides](https://docs.kolo.ciranda.dev): a [desktop chat](https://github.com/ciranda-dev/kolo-chat-wails3-starter), a [video call](https://github.com/ciranda-dev/kolo-meet-wails3-starter), a [shared document](https://github.com/ciranda-dev/kolo-braid-starter) or [file sharing](https://github.com/ciranda-dev/kolo-share-example).
+Kolo is in beta: the libraries are at 0.1.1, except kolo-id, kolo-codec, kolo-log, kolo-store, kolo-gossip, kolo-mls, kolo-audio and kolo-video at 0.1.0, and the API can change before 1.0.0. kolo-gossip and kolo-mls are experimental. The bridges are still private and come soon: kolo-ipc (local connections to a Kolo program), kolo-rpc (a Kolo node driven from any language), kolo-http (HTTP between peers, and a gateway for browsers) and kolo-ffi (a C interface, with a JavaScript package first). Start with the [guides](https://docs.kolo.ciranda.dev): a [desktop chat](https://github.com/ciranda-dev/kolo-chat-wails3-starter), a [video call](https://github.com/ciranda-dev/kolo-meet-wails3-starter), a [shared document](https://github.com/ciranda-dev/kolo-braid-starter) or [file sharing](https://github.com/ciranda-dev/kolo-share-example).
 
 ## Building blocks for Bare and Pear
 
@@ -43,7 +43,7 @@ Open-source modules we use in Capy and share with everyone building on the Holep
 | [hyperswarm-dht-relay](https://github.com/ciranda-dev/hyperswarm-dht-relay) | The Hyperswarm DHT over other transports, such as WebSocket |
 | [dht-relay-http](https://github.com/ciranda-dev/dht-relay-http) | The Hyperswarm DHT over plain HTTP, for hosts that have nothing else |
 | [backdrop](https://github.com/ciranda-dev/backdrop) · [backdrop-react-native](https://github.com/ciranda-dev/backdrop-react-native) | Background blur and replacement for camera streams, on the web, Electron and mobile |
-| [bare-watchos](https://github.com/ciranda-dev/bare-watchos) | Embedding Bare in a watchOS app |
+| [bare-watchos](https://github.com/ciranda-dev/bare-watchos) | A peer-to-peer shared switch on watchOS, with Bare (upstream supports watchOS since Bare 1.37.1) |
 
 ## Built with
 
