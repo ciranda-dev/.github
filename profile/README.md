@@ -59,4 +59,4 @@ Kolo and its libraries are free and open source. If they save you time, you can 
 
 ## Contact
 
-[hello@ciranda.dev](mailto:hello@ciranda.dev) · [YouTube](https://www.youtube.com/@cirandalabs) · [X](https://x.com/cirandalabs) · [Bluesky](https://bsky.app/profile/cirandalabs.bsky.social) · [LinkedIn](https://www.linkedin.com/company/144083920)
+[hello@ciranda.dev](mailto:hello@ciranda.dev) · [YouTube](https://www.youtube.com/@cirandalabs) · [X](https://x.com/cirandalabs) · [Bluesky](https://bsky.app/profile/cirandalabs.bsky.social) · [LinkedIn](https://www.linkedin.com/company/cirandalabs)
