@@ -7,12 +7,13 @@
 
 Ciranda builds peer-to-peer software in the open. People connect directly, their data stays on their own devices, and no server needs to read it.
 
-[Website](https://ciranda.dev) · [Kolo](https://kolo.ciranda.dev) · [Docs](https://docs.kolo.ciranda.dev) · [Capy](https://capy.ciranda.dev)
+[Website](https://ciranda.dev) · [Myna](https://myna.ciranda.dev) · [Kolo](https://kolo.ciranda.dev) · [Docs](https://docs.kolo.ciranda.dev) · [Capy](https://capy.ciranda.dev)
 
 ## What we build
 
 | | |
 |---|---|
+| **[Myna](https://myna.ciranda.dev)** | Our first product: a desktop app that sends one video to YouTube, TikTok, LinkedIn, Instagram, Bluesky and X, schedules it and shows the stats, or lets an AI agent do it. Your keys, your computer, no server of ours. Built with Kolo. In beta. |
 | **[Kolo](https://kolo.ciranda.dev)** | A peer-to-peer stack in Go: identity, encrypted connections, peer discovery, signed data, encrypted groups, files and live audio and video. Small libraries, open source, one job each. |
 | **[Capy](https://capy.ciranda.dev)** | Peer-to-peer meeting rooms for desktop and mobile. Calls, shared notes and a whiteboard, with transcripts and minutes made on your own computer. [Download](https://capy.ciranda.dev/downloads) · [Releases](https://github.com/ciranda-dev/capy-releases) |
 | **Kolo examples** | Five desktop apps built only with the Kolo libraries: [Chat](https://github.com/ciranda-dev/kolo-chat-wails3-example), [Board](https://github.com/ciranda-dev/kolo-board-wails3-example), [Meet](https://github.com/ciranda-dev/kolo-meet-wails3-example), [Share](https://github.com/ciranda-dev/kolo-share-wails3-example) and [Group](https://github.com/ciranda-dev/kolo-group-wails3-example). |
