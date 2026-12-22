@@ -13,9 +13,9 @@ Ciranda builds peer-to-peer software in the open. People connect directly, their
 
 | | |
 |---|---|
-| **[Myna](https://myna.ciranda.dev)** | Our first product: a desktop app that sends one video to YouTube, TikTok, LinkedIn, Instagram, Bluesky and X, schedules it and shows the stats, or lets an AI agent do it. Your keys, your computer, no server of ours. Built with Kolo. In beta. |
+| **[Myna](https://myna.ciranda.dev)** | Our first product: a desktop app that sends one video to YouTube, TikTok, LinkedIn, Instagram, Facebook Pages, Bluesky and X, schedules it and shows the stats, or lets an AI agent do it. Your keys, your computer, no server of ours. Built with Kolo. Open source under AGPL-3.0, in beta. [Code](https://github.com/ciranda-dev/myna) · [Download](https://myna.ciranda.dev/download/) · [Your own relay](https://github.com/ciranda-dev/myna-relay) |
 | **[Kolo](https://kolo.ciranda.dev)** | A peer-to-peer stack in Go: identity, encrypted connections, peer discovery, signed data, encrypted groups, files and live audio and video. Small libraries, open source, one job each. |
-| **[Capy](https://capy.ciranda.dev)** | Peer-to-peer meeting rooms for desktop and mobile. Calls, shared notes and a whiteboard, with transcripts and minutes made on your own computer. [Download](https://capy.ciranda.dev/downloads) · [Releases](https://github.com/ciranda-dev/capy-releases) |
+| **[Capy](https://capy.ciranda.dev)** | Peer-to-peer meeting rooms for desktop, phone and Apple Watch. Calls, shared notes and a whiteboard, with live notes and translated captions made on your own computer. Open source under AGPL-3.0: [desktop](https://github.com/ciranda-dev/capy), [phone](https://github.com/ciranda-dev/capy-mobile), [watch](https://github.com/ciranda-dev/capy-watch), [worker](https://github.com/ciranda-dev/capy-worker) and [capy-kit](https://github.com/ciranda-dev/capy-kit), a company's own network pieces. [Capy Enterprise](https://capy.ciranda.dev/enterprise) adds an organization for your company, under a commercial license. [Download](https://capy.ciranda.dev/downloads) · [Releases](https://github.com/ciranda-dev/capy/releases) |
 | **Kolo examples** | Five desktop apps built only with the Kolo libraries: [Chat](https://github.com/ciranda-dev/kolo-chat-wails3-example), [Board](https://github.com/ciranda-dev/kolo-board-wails3-example), [Meet](https://github.com/ciranda-dev/kolo-meet-wails3-example), [Share](https://github.com/ciranda-dev/kolo-share-wails3-example) and [Group](https://github.com/ciranda-dev/kolo-group-wails3-example). |
 
 ## The Kolo stack
@@ -52,7 +52,7 @@ Capy's on-device transcription, translation and notes run on [QVAC](https://gith
 
 ## Support the work
 
-Kolo and its libraries are free and open source. If they save you time, you can help us keep going.
+Myna, Capy and the Kolo libraries are free and open source. If they save you time, you can help us keep going.
 
 <a href="https://ko-fi.com/ciranda"><img alt="Support us on Ko-fi" src="https://img.shields.io/badge/Ko--fi-support%20us-FF5E5B?logo=ko-fi&logoColor=white&style=for-the-badge"></a>
 <a href="https://buymeacoffee.com/ciranda"><img alt="Buy us a coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support%20us-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge"></a>
